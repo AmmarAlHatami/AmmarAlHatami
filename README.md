@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ammar%20Al-Hatami&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20Lecturer&descAlignY=58&descSize=18" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=200&section=header&text=Ammar%20Al-Hattami&fontSize=48&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=AI%20Engineer%20%E2%80%A2%20Data%20Analyst%20%E2%80%A2%20Lecturer&descAlignY=58&descSize=18" width="100%"/>
 
 <a href="https://github.com/AmmarAlHattami">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3500&pause=900&color=36BCF7&center=true&vCenter=true&width=640&lines=Deep+Learning+%26+Computer+Vision;Medical+Imaging+AI;Data+Analytics+%26+Statistical+Modeling;Building+intelligent+apps+with+Python+%26+Flutter" alt="Typing SVG" />
