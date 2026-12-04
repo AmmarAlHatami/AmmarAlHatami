@@ -27,7 +27,7 @@ My work sits where **deep learning, computer vision and data analytics** meet pr
 - 🎓 Teaching **Deep Learning, Statistical Analysis for Data Science and Computer Networks**
 - 🎓 M.Sc. — Beijing Technology and Business University
 
-> **عمار الحاتمي** — مهندس ذكاء اصطناعي ومحلّل بيانات ومحاضر جامعي، أحوّل البيانات إلى حلول ذكية تخدم الصحة والتعليم.
+> **عمار الحطامي** — مهندس ذكاء اصطناعي ومحلّل بيانات ومحاضر جامعي، أحوّل البيانات إلى حلول ذكية تخدم الصحة والتعليم.
 
 ---
 
